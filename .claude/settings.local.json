@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/dev/job-tracker/**)",
+      "Read(//c/dev/**)",
+      "Bash(npm install *)",
+      "PowerShell($npm = \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\v24.15.0\\\\npm.cmd\"; Set-Location \"C:\\\\dev\\\\job-tracker\\\\job-tracker\"; & $npm install 2>&1)",
+      "PowerShell($nodeDir = \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\v24.15.0\"; $env:PATH = \"$nodeDir;$env:PATH\"; & \"$nodeDir\\\\node.exe\" --version; $npm = \"$nodeDir\\\\npm.cmd\"; Set-Location \"C:\\\\dev\\\\job-tracker\\\\job-tracker\"; & $npm install 2>&1)",
+      "PowerShell($nodeDir = \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\v24.15.0\"; $env:PATH = \"$nodeDir;$env:PATH\"; & \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\nvm.exe\" list 2>&1)",
+      "PowerShell($nodeDir = \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\v24.15.0\"; $env:PATH = \"$nodeDir;$env:PATH\"; & \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\nvm.exe\" install 22 2>&1)",
+      "PowerShell($nodeDir = \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\v24.15.0\"; $env:PATH = \"$nodeDir;$env:PATH\"; $npm = \"$nodeDir\\\\npm.cmd\"; Set-Location \"C:\\\\dev\\\\job-tracker\\\\job-tracker\"; & $npm install 2>&1)",
+      "PowerShell($nodeDir = \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\v24.15.0\"; $env:PATH = \"$nodeDir;$env:PATH\"; $npm = \"$nodeDir\\\\npm.cmd\"; Set-Location \"C:\\\\dev\\\\job-tracker\\\\job-tracker\\\\client\"; & $npm install 2>&1)",
+      "PowerShell($nodeDir = \"C:\\\\Users\\\\kitte\\\\AppData\\\\Roaming\\\\nvm\\\\v24.15.0\"; $env:PATH = \"$nodeDir;$env:PATH\"; Set-Location \"C:\\\\dev\\\\job-tracker\\\\job-tracker\"; $proc = Start-Process -FilePath \"$nodeDir\\\\node.exe\" -ArgumentList \"server/index.js\" -PassThru -WindowStyle Hidden; Start-Sleep -Seconds 3; try { $r = Invoke-WebRequest -Uri \"http://localhost:3001/api/entries\" -UseBasicParsing; \"Status: $\\($r.StatusCode\\) Body: $\\($r.Content\\)\" } catch { \"Error: $_\" } finally { Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue })"
+    ]
+  }
+}
